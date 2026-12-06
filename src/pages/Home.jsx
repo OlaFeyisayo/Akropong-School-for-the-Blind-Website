@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Quote, Heart, ArrowRight } from 'lucide-react';
+import { Quote, ArrowRight } from 'lucide-react';
 import Hero from '../components/Hero.jsx';
 import Programs from '../components/Programs.jsx';
 import ParallaxBg from '../components/ParallaxBg.jsx';
@@ -40,31 +40,6 @@ export default function Home() {
 
       {/* Programs — solid surface for readability */}
       <Programs />
-
-      {/* Donate — glass panel over a parallax photo */}
-      <section className="relative isolate overflow-hidden">
-        <ParallaxBg src="/images/events-march.jpg" />
-        <div
-          className="absolute inset-0 bg-gradient-to-br from-navy/55 via-navy/38 to-navy/20"
-          aria-hidden="true"
-        ></div>
-        <div className="relative wrap py-20 sm:py-28">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-3xl glass p-8 shadow-2xl sm:flex-row sm:items-center sm:p-10">
-            <div className="min-w-0">
-              <h2 className="text-3xl text-white sm:text-4xl">Your gift changes a child&rsquo;s life</h2>
-              <p className="mt-2 max-w-xl text-sky-soft">
-                Help provide Braille books, meals, learning materials and loving care.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <Link to="/donate" className="btn btn-gold">
-                <Heart className="h-5 w-5" aria-hidden="true" /> Donate now
-              </Link>
-              <Link to="/admissions" className="btn btn-outline-light">Admissions</Link>
-            </div>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

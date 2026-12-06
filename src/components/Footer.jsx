@@ -8,7 +8,6 @@ const NAV = [
   { to: '/programs', label: 'Programs' },
   { to: '/admissions', label: 'Admissions' },
   { to: '/events', label: 'Events' },
-  { to: '/donate', label: 'Donate' },
   { to: '/contact', label: 'Contact' },
 ];
 
@@ -73,8 +72,20 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/15">
-        <div className="wrap py-5 text-sm text-sky-soft">
-          © {year} Akropong School for the Blind. All rights reserved.
+        <div className="wrap flex flex-col gap-4 py-5 text-sm text-sky-soft sm:flex-row sm:items-center sm:justify-between sm:pr-24">
+          <p>© {year} Akropong School for the Blind. All rights reserved.</p>
+          <div className="flex flex-wrap items-center gap-3">
+            <span>Created by</span>
+            {/* Transparent background, white lettering, crests in full colour */}
+            <img
+              src="/images/created-by-lancaster-tag-white.webp"
+              alt="Lancaster University Ghana and Transnational Academic Group Ghana Ltd."
+              className="block h-11 w-auto max-w-full sm:h-12"
+              width="1804"
+              height="345"
+              loading="lazy"
+            />
+          </div>
         </div>
       </div>
     </footer>
