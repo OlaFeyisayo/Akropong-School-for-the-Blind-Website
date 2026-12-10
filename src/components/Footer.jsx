@@ -75,7 +75,7 @@ export default function Footer() {
         <div className="wrap flex flex-col gap-4 py-5 text-sm text-sky-soft sm:flex-row sm:items-center sm:justify-between sm:pr-24">
           <p>© {year} Akropong School for the Blind. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-3">
-            <span>Created by</span>
+            <span>A gift from</span>
             {/* Transparent background, white lettering, crests in full colour */}
             <img
               src="/images/created-by-lancaster-tag-white.webp"
