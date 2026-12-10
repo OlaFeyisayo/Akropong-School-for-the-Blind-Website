@@ -32,8 +32,7 @@ Everything below is clearly marked in the code:
    where messages go. The email also appears in the footer (`Footer.jsx`).
 2. **Phone number** — `SCHOOL_PHONE_DISPLAY` and `SCHOOL_PHONE_TEL` in
    `src/components/Contact.jsx` (currently `055 351 1126`). Shown on the Contact
-   page and footer. The Donate page's "contact us on …" number is in
-   `src/components/Donate.jsx`.
+   page and footer.
 3. **Photos** — `public/images/`. Swap in your own images (keep the same file
    names, or update the `src` + `alt` text in `Hero.jsx`, `About.jsx` and
    `Events.jsx`). The location links (contact card + footer) open the school on
@@ -45,12 +44,10 @@ Everything below is clearly marked in the code:
 6. **Awards** — `src/components/Awards.jsx` holds the achievements (Goalball,
    Braille Literacy Competition, choral festival).
 
-## Contact & donations
+## Contact
 
 - **Contact form:** opens the visitor's email app addressed to the school
   (`SCHOOL_EMAIL`), with validation and screen-reader status messages.
-- **Donate:** the Donate page invites visitors to call the school's number to
-  give (tap-to-call), rather than online payment.
 
 ## Accessibility
 
@@ -71,8 +68,7 @@ This is a school for the blind, so accessibility is treated as critical:
 ## Pages
 
 The site has separate pages, each with its own URL:
-`/` (home), `/about`, `/programs`, `/admissions`, `/events`, `/donate`,
-`/contact`, plus a 404 page. Routing is handled client-side with React Router;
+`/` (home), `/about`, `/programs`, `/admissions`, `/events`, `/contact`, plus a 404 page. Routing is handled client-side with React Router;
 `public/_redirects` ensures a direct visit or refresh of any URL still loads
 correctly on Netlify.
 
@@ -86,7 +82,7 @@ src/
   main.jsx                 # BrowserRouter mount
   pages/                   # one file per page/URL
     Home.jsx  AboutPage.jsx  ProgramsPage.jsx  AdmissionsPage.jsx
-    EventsPage.jsx  DonatePage.jsx  ContactPage.jsx  NotFound.jsx
+    EventsPage.jsx  ContactPage.jsx  NotFound.jsx
   components/
     Layout.jsx             # shared nav + footer + accessibility widget + <Outlet/>
     ScrollToTop.jsx        # scrolls to top on page change
@@ -94,7 +90,7 @@ src/
     ParallaxBg.jsx         # parallax background image (reduced-motion aware)
     PageHero.jsx           # glass + parallax banner for inner pages
     Nav.jsx  Hero.jsx  About.jsx  Programs.jsx  Admissions.jsx
-    Events.jsx  Awards.jsx  Donate.jsx  Contact.jsx  Footer.jsx
+    Events.jsx  Awards.jsx  Contact.jsx  Footer.jsx
     AccessibilityWidget.jsx
 public/
   images/                  # school photos + logo.webp (also used as favicon)

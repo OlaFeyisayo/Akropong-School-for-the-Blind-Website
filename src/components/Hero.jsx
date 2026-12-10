@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Heart, GraduationCap, Sparkles } from 'lucide-react';
+import { GraduationCap, Sparkles, Mail } from 'lucide-react';
 import ParallaxBg from './ParallaxBg.jsx';
 
 const STATS = [
@@ -35,11 +35,11 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/donate" className="btn btn-gold">
-              <Heart className="h-5 w-5" aria-hidden="true" /> Donate now
-            </Link>
-            <Link to="/admissions" className="btn btn-outline-light">
+            <Link to="/admissions" className="btn btn-gold">
               <GraduationCap className="h-5 w-5" aria-hidden="true" /> Admissions
+            </Link>
+            <Link to="/contact" className="btn btn-outline-light">
+              <Mail className="h-5 w-5" aria-hidden="true" /> Contact us
             </Link>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import { Menu, X, Heart } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import Logo from './Logo.jsx';
 
 const LINKS = [
@@ -50,11 +50,6 @@ export default function Nav() {
               </NavLink>
             </li>
           ))}
-          <li className="ml-1">
-            <Link to="/donate" className="btn btn-gold">
-              <Heart className="h-5 w-5" aria-hidden="true" /> Donate
-            </Link>
-          </li>
         </ul>
 
         {/* Mobile toggle */}
@@ -81,11 +76,6 @@ export default function Nav() {
                 </NavLink>
               </li>
             ))}
-            <li className="pt-1">
-              <Link to="/donate" className="btn btn-gold w-full" onClick={() => setOpen(false)}>
-                <Heart className="h-5 w-5" aria-hidden="true" /> Donate
-              </Link>
-            </li>
           </ul>
         </div>
       )}
